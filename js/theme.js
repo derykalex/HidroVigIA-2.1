@@ -1,0 +1,1 @@
+const themeButton=document.getElementById("theme");function theme(){document.body.classList.toggle("dark",localStorage.getItem("hvtheme")==="dark")}theme();if(themeButton)themeButton.onclick=()=>{localStorage.setItem("hvtheme",document.body.classList.contains("dark")?"light":"dark");theme()};
